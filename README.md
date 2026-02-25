@@ -1,5 +1,8 @@
 # FUTURE_DS_01
 
+# Data Source
+https://www.kaggle.com/datasets/carrie1/ecommerce-data
+
 # Business Sales Performance Analytics
 ### Project Overview
 Analysis of an e-commerce dataset to identify revenue trends and top-performing products/regions.
